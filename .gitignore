@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.exe
+*.a
+*.o
+*.keys
+*.sav
+*.nsp
+*.xci
+*.csv
+dsu_calibration*.cfg
+build-cache/
+build-kit/
+romfs/
